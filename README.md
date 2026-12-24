@@ -8,7 +8,7 @@
   <a href="mailto:epittman341@gmail.com">
     <img src="https://img.shields.io/badge/-Email-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
   </a>
-  <a href="https://www.linkedin.com/in/edward-miguel-pittman-medina-81b564274/" target="_blank">
+  <a href="https://www.linkedin.com/in/edward-pittman-medina-81b564274/" target="_blank">
     <img src="https://img.shields.io/badge/-LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="https://wa.me/51993964021" target="_blank">
