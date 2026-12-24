@@ -35,20 +35,22 @@ Actualmente trabajo en **Nova Smart** (distribuidor autorizado Claro), donde fun
 **Backend & Bases de datos**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=supabase,postgres,firebase,nodejs,py,cs,mysql" height="45" alt="Supabase, PostgreSQL, Firebase, Node.js, Python, C#, MySQL" />
+  <img src="https://skillicons.dev/icons?i=supabase,postgres,firebase,nodejs,express,py,cs,dotnet,mysql" height="45" alt="Supabase, PostgreSQL, Firebase, Node.js, Express, Python, C#, .NET, MySQL" />
 </p>
 
 **Web**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=js,nextjs,astro,vite,tailwind,html,css" height="45" alt="JavaScript, Next.js, Astro, Vite, Tailwind, HTML, CSS" />
+  <img src="https://skillicons.dev/icons?i=js,nextjs,astro,vite,tailwind,bootstrap,html,css" height="45" alt="JavaScript, Next.js, Astro, Vite, Tailwind, Bootstrap, HTML, CSS" />
 </p>
 
-**Herramientas**
+**Herramientas & Despliegue**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,idea,figma,npm,unity" height="45" alt="Git, GitHub, VS Code, IntelliJ IDEA, Figma, npm, Unity" />
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,visualstudio,idea,figma,npm,unity,vercel,netlify,gcp,linux" height="45" alt="Git, GitHub, VS Code, Visual Studio, IntelliJ IDEA, Figma, npm, Unity, Vercel, Netlify, Google Cloud, Linux" />
 </p>
+
+**También trabajo con:** Expo y EAS Build · Android Device Owner (MDM) · Google Play Console · notificaciones push (FCM) · ExoPlayer y HLS/DASH · WhatsApp Business API · Gemini, Groq y Ollama · OCR con Tesseract.js · extensiones de Chrome · SQL Server
 
 ---
 
