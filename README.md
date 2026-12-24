@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="header.svg?v=2" alt="Edward Pittman, ingeniero de software" width="100%" />
+  <img src="header.svg?v=3" alt="Edward Pittman, desarrollador mobile y full stack" width="100%" />
 </div>
 
 <br />
@@ -11,125 +11,78 @@
   <a href="https://www.linkedin.com/in/edward-miguel-pittman-medina-81b564274/" target="_blank">
     <img src="https://img.shields.io/badge/-LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="https://portafolio-xi-beige.vercel.app/" target="_blank">
-    <img src="https://img.shields.io/badge/-Portafolio-000000?style=flat-square&logo=vercel&logoColor=white" alt="Portafolio" />
-  </a>
-  <a href="https://wa.me/51907377938" target="_blank">
+  <a href="https://wa.me/51993964021" target="_blank">
     <img src="https://img.shields.io/badge/-WhatsApp-25D366?style=flat-square&logo=whatsapp&logoColor=white" alt="WhatsApp" />
   </a>
 </p>
 
 ---
 
-## Actualmente
+## Sobre mí
 
-<div align="center">
+**Desarrollador Mobile con experiencia Full Stack.** Construyo aplicaciones móviles empresariales con React Native y Kotlin, junto con su backend y base de datos, desde la arquitectura hasta la publicación.
 
-### Desarrollador FullStack en **Nova Smart**
-**Distribuidor Autorizado Claro**
-
-Uno de los primeros desarrolladores del área de Sistemas de la empresa. Diseño la arquitectura de base de datos y desarrollo su ecosistema completo: sitio web corporativo, app móvil empresarial, bandeja de atención por WhatsApp y automatización con la API de Meta.
-
-<img src="https://img.shields.io/badge/Julio%202026%20--%20Actualidad-0d1117?style=for-the-badge" alt="periodo" />
-
-</div>
+Actualmente trabajo en **Nova Smart** (distribuidor autorizado Claro), donde fundé el área de Sistemas junto al equipo inicial.
 
 ## Tecnologías
 
-**Frontend**
+**Móvil & TV**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,astro,tailwind,figma" height="45" />
+  <img src="https://skillicons.dev/icons?i=react,ts,kotlin,java,androidstudio" height="45" alt="React Native, TypeScript, Kotlin, Java, Android Studio" />
 </p>
 
 **Backend & Bases de datos**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=nodejs,cs,py,postgres,mysql,firebase,supabase" height="45" />
+  <img src="https://skillicons.dev/icons?i=supabase,postgres,firebase,nodejs,py,cs,mysql" height="45" alt="Supabase, PostgreSQL, Firebase, Node.js, Python, C#, MySQL" />
 </p>
 
-**Móvil & Game Dev**
+**Web**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=kotlin,java,androidstudio,unity" height="45" />
+  <img src="https://skillicons.dev/icons?i=js,nextjs,astro,vite,tailwind,html,css" height="45" alt="JavaScript, Next.js, Astro, Vite, Tailwind, HTML, CSS" />
 </p>
 
 **Herramientas**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,visualstudio,idea,npm" height="45" />
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,idea,figma,npm,unity" height="45" alt="Git, GitHub, VS Code, IntelliJ IDEA, Figma, npm, Unity" />
 </p>
 
 ---
 
-## Proyectos destacados
+## Experiencia
 
-**Nova Smart**
-- Fundé, junto al equipo inicial, el área de Sistemas de la empresa. Diseño y construyo la arquitectura de base de datos que sostiene todos los productos internos.
-- **Sitio web corporativo:** landing page con catálogo de productos y servicios de Fibra Óptica FTTH/HFC, canal de ventas, coordinación de instalaciones y bolsa de trabajo. Stack: Astro + TypeScript.
-- **App móvil empresarial:** sistema con roles y permisos granulares por módulo y área; ventas, instalaciones, almacén, auditorías con firma digital, caja, mantenimiento de flota vehicular, rastreo de productos y asistencia con reconocimiento facial. Stack: Expo/React Native + Supabase.
-- **Bandeja de WhatsApp:** panel con dashboard de métricas, chat en tiempo real y editor de plantillas para el bot, conectado a Supabase Edge Functions.
-- **Automatización de WhatsApp:** bot construido sobre la API de Meta (WhatsApp Business Cloud API) con Python y TypeScript.
+### Nova Smart · julio 2026 – actualidad
 
-**GOYO MOTORS** — ERP
-- Lideré la digitalización integral de la empresa, diseñando desde cero un ERP multi-sucursal con Firestore independiente por sede.
-- Módulo de inventario con control de stock por lotes bajo lógica FIFO y transacciones atómicas.
-- Módulos de productos, ingresos, ventas, cotizaciones, créditos, devoluciones, clientes, proveedores, empleados, caja y auditoría.
-- Generación de PDFs, exportación a Excel y dashboard analítico con Recharts.
-- Stack: Next.js + Firebase.
+- **App móvil empresarial:** centraliza ventas, operaciones de campo, almacén, personal y control interno, con permisos por módulo y área. `Expo / React Native` `TypeScript` `Supabase`
+- **Automatización de tiendas** (en despliegue): tablet en modo quiosco donde el cliente saca su turno y el personal marca asistencia con foto, y una pantalla de llamados para la tele. `React Native` `Kotlin` `PostgreSQL`
+- **MDM:** gestión remota de los celulares de los técnicos mediante una app con privilegios de Device Owner. `Kotlin` `Supabase Edge Functions`
+- **WhatsApp Business:** bot sobre la API de Meta y panel de atención en tiempo real con seguimiento de clientes. `Python` `TypeScript` `React`
 
-**Ayni.pe**
-- Marketplace tipo Uber que conecta clientes con profesionales y freelancers verificados cerca de su ubicación.
-- Doble modo cliente/profesional, geolocalización en tiempo real y verificación de prestadores de servicio.
-- Desarrollado para la feria comercial de la carrera de Administración de la UNTELS.
-- Stack: Expo/React Native + Firebase.
+### SIMA ISP · freelance · marzo – junio 2026
 
-**SIMATV** — Aplicación IPTV para Android TV y Smart TV
-- Co-desarrollo para la empresa de telecomunicaciones SIMA: streaming de canales en vivo con alta disponibilidad.
-- UI/UX nativa para pantallas grandes, con navegación controlada exclusivamente por control remoto (D-pad).
-- Integración y optimización de protocolos HLS/DASH, reduciendo la latencia y el tiempo de zapping.
-- Arquitectura para gestión de listas de canales y sincronización de la Guía Electrónica de Programación (EPG) en tiempo real.
-- Stack: Kotlin nativo.
+- **SIMATV:** app de IPTV para Smart TV y Android TV, con streaming HLS/DASH, guía de programación y control remoto. `Kotlin` `ExoPlayer`
 
-**RESCUEMAL** — App móvil de rescate animal
-- Aplicación orientada a la problemática de animales en situación de calle, alineada con los ODS.
-- Arquitectura híbrida Kotlin/Java, integración con Google Maps Platform para geolocalización y trazado de rutas de rescate.
-- Infraestructura de datos en Firebase: Cloud Firestore para sincronización en tiempo real y Firebase Storage para evidencias fotográficas.
-- Digitalicé el proceso de rescate y adopción, sustituyendo métodos informales por una plataforma centralizada.
+### Goyo Motors · freelance · julio 2025 – junio 2026
 
-**Consultas Perú** — Herramienta de consulta DNI/RUC
-- App de búsqueda de personas mediante DNI o RUC: devuelve todos los datos asociados al documento.
-- Guarda cada búsqueda en caché (Firestore), quedando registrada en la base de datos para consultas futuras.
-- Stack: Next.js + Vercel + Firebase, integración con Factiliza API.
+- **ERP multi-sucursal:** inventario por lotes (FIFO), ventas, créditos, caja y auditoría. `Next.js` `Firebase`
 
-**FormBlaster** — Masificador de respuestas para Google Forms
-- Analiza el payload del formulario para detectar sus campos automáticamente.
-- Permite configurar cada campo con un valor fijo o aleatorio entre varias opciones.
-- Envía las respuestas en modo ráfaga (con delay configurable) o programado (cada N minutos).
-- Stack: Next.js + TypeScript, desplegado en Vercel.
+<sub>El código de Nova Smart y SIMA es privado porque pertenece a cada empresa.</sub>
 
-**WhatsApp Line Extractor**
-- Extensión de Chrome que detecta automáticamente las fotos abiertas en WhatsApp Web.
-- Aplica OCR con Tesseract.js para leer el campo "Línea" y copia el número extraído al portapapeles.
-- Historial de las últimas 100 lecturas. Desarrollada para agilizar una tarea operativa diaria.
+## Proyectos propios
 
-**Herramienta CLI para Git & GitHub**
-- CLI multiplataforma en Node.js que automatiza todo el ciclo de vida de un repositorio (init, staging, commits, sync).
-- Flujos interactivos en terminal con readline-sync y manejo de procesos del sistema (child_process).
-- Integración con la API/CLI de GitHub (gh) para autenticación y aprovisionamiento de repositorios en la nube.
-- Alias contextuales (`gracias-edward` / `actualiza-edward`) para flujos de quick-push. Publicado como paquete npm.
-
-**L'Elixir** — Catálogo virtual
-- Catálogo virtual publicitario para la venta de perfumes, orientado a conversión.
-- Construido con Astro para una carga rápida y una experiencia de navegación ligera.
-
-**ControlPorts**
-- CLI multiplataforma para Windows que lista, busca e inspecciona procesos ocupando puertos.
-- Permite terminarlos por puerto o PID directamente desde la terminal, con menú interactivo. Publicado como paquete npm.
-
-**FastData**
-- Extensión de Chrome que rellena formularios web con datos ficticios realistas para 10 países de Latinoamérica y España/Portugal.
-- Detección inteligente de campos y soporte para React/Vue.
+| Proyecto | Qué hace | Tecnologías |
+|---|---|---|
+| **Mikhuna** | Plan semanal de comidas con IA, según perfil y presupuesto | React Native, Supabase, Gemini |
+| [**Ayni.pe**](https://github.com/EdwardPM05/Ayni-mobile) | Conecta clientes con profesionales verificados cercanos | React Native, Firebase |
+| [**RescueMal**](https://github.com/EdwardPM05/rescate-animal) | Reporte y rescate de animales con mapas y rutas | Kotlin, Java, Firebase |
+| [**Qhawana**](https://qhawana.epittman.dev/) | Audita la seguridad de un sitio web y le pone nota | React, TypeScript, Node.js |
+| **Limpiador PC** | Analiza Windows y borra solo lo que confirmas | Python |
+| [**Gracias-Edward**](https://github.com/EdwardPM05/Gracias-Edward) | CLI que automatiza Git y GitHub, publicada en npm | Node.js |
+| [**ControlPorts**](https://github.com/EdwardPM05/ControlPorts) | CLI para ver y liberar puertos en Windows, publicada en npm | Node.js |
+| [**FastData**](https://github.com/EdwardPM05/FastData) | Extensión de Chrome que llena formularios con datos de prueba | JavaScript |
 
 ---
 

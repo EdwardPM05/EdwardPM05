@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 320" width="840" height="320" role="img" aria-label="Edward Pittman, ingeniero de software">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 320" width="840" height="320" role="img" aria-label="Edward Pittman, desarrollador mobile y full stack">
   <style>
     .m { font-family: ui-monospace, "Cascadia Code", "Consolas", "JetBrains Mono", monospace; }
     .prompt { fill: #58a6ff; }
@@ -45,9 +45,9 @@
   <g class="m">
     <text x="24" y="76" font-size="15" class="r r1"><tspan class="prompt">PS C:\Users\edward&#62;</tspan> <tspan class="txt">whoami</tspan></text>
     <text x="24" y="134" font-size="42" class="name r r2">Edward Pittman</text>
-    <text x="24" y="166" font-size="17" class="dim r r3">ingeniero de software &#183; Lima, Per&#250;</text>
+    <text x="24" y="166" font-size="17" class="dim r r3">desarrollador mobile &#183; full stack &#183; Lima, Per&#250;</text>
     <text x="24" y="218" font-size="15" class="r r4"><tspan class="prompt">PS C:\Users\edward&#62;</tspan> <tspan class="txt">stack --actual</tspan></text>
-    <text x="24" y="250" font-size="16" class="r r5"><tspan class="acc">Web</tspan><tspan class="txt"> &#183; </tspan><tspan class="acc2">M&#243;vil</tspan><tspan class="txt"> &#183; </tspan><tspan class="acc">TV</tspan><tspan class="txt"> &#183; </tspan><tspan class="acc2">Automatizaci&#243;n</tspan><tspan class="txt"> &#183; Base de Datos</tspan></text>
+    <text x="24" y="250" font-size="16" class="r r5"><tspan class="acc">M&#243;vil</tspan><tspan class="txt"> &#183; </tspan><tspan class="acc2">Web</tspan><tspan class="txt"> &#183; </tspan><tspan class="acc">TV</tspan><tspan class="txt"> &#183; </tspan><tspan class="acc2">Automatizaci&#243;n</tspan><tspan class="txt"> &#183; Base de Datos</tspan></text>
     <text x="24" y="298" font-size="15" class="r r6"><tspan class="prompt">PS C:\Users\edward&#62;</tspan> <tspan class="txt"></tspan></text>
     <rect class="cursor r r6" x="203" y="285" width="9" height="16" rx="1"/>
   </g>
