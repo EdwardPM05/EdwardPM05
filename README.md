@@ -59,7 +59,7 @@ Actualmente trabajo en **Nova Smart** (distribuidor autorizado Claro), donde fun
 ### Nova Smart · julio 2026 – actualidad
 
 - **App móvil empresarial:** centraliza ventas, operaciones de campo, almacén, personal y control interno, con permisos por módulo y área. `Expo / React Native` `TypeScript` `Supabase`
-- **Automatización de tiendas** (en despliegue): tablet en modo quiosco donde el cliente saca su turno y el personal marca asistencia con foto, y una pantalla de llamados para la tele. `React Native` `Kotlin` `PostgreSQL`
+- **Automatización de tiendas:** tablet en modo quiosco donde el cliente saca su turno y el personal marca asistencia con foto, y una pantalla de llamados para la tele. `React Native` `Kotlin` `PostgreSQL`
 - **MDM:** gestión remota de los celulares de los técnicos mediante una app con privilegios de Device Owner. `Kotlin` `Supabase Edge Functions`
 - **WhatsApp Business:** bot sobre la API de Meta y panel de atención en tiempo real con seguimiento de clientes. `Python` `TypeScript` `React`
 
