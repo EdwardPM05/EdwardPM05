@@ -91,6 +91,10 @@ Actualmente trabajo en **Nova Smart** (distribuidor autorizado Claro), donde fun
 ## Actividad
 
 <div align="center">
+  <img src="https://raw.githubusercontent.com/EdwardPM05/EdwardPM05/trofeos-output/trofeos.svg" width="490" alt="Trofeos de GitHub de Edward: commits, repositorios, lenguajes, experiencia, estrellas, seguidores, issues y pull requests" />
+</div>
+
+<div align="center">
   <img src="https://streak-stats.demolab.com?user=EdwardPM05&locale=en&mode=daily&theme=dracula&hide_border=false&border_radius=5" height="150" alt="streak graph" />
 </div>
 

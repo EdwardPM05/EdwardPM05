@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: [".github/workflows/trofeos.yml"]
+    paths: [".github/workflows/trofeos.yml", ".github/ordenar_trofeos.py"]
 
 permissions:
   contents: write
@@ -16,6 +16,10 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+
       - name: Generar la imagen
         uses: ryo-ma/github-profile-trophy@43736b50a82fca73c8df1c81abb40aa03519975c
         with:
@@ -23,6 +27,9 @@ jobs:
           output_path: dist/trofeos.svg
           token: ${{ github.token }}
           theme: dracula
+
+      - name: Acomodar en filas
+        run: python3 .github/ordenar_trofeos.py dist/trofeos.svg
 
       - name: Publicar en la rama trofeos-output
         env:
