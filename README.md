@@ -61,6 +61,7 @@ Actualmente trabajo en **Nova Smart** (distribuidor autorizado Claro), donde fun
 - **App móvil empresarial:** centraliza ventas, operaciones de campo, almacén, personal y control interno, con permisos por módulo y área. `Expo / React Native` `TypeScript` `Supabase`
 - **Automatización de tiendas:** tablet en modo quiosco donde el cliente saca su turno y el personal marca asistencia con foto, y una pantalla de llamados para la tele. `React Native` `Kotlin` `PostgreSQL`
 - **MDM:** gestión remota de los celulares de los técnicos mediante una app con privilegios de Device Owner. `Kotlin` `Supabase Edge Functions`
+- **Quiosco:** app que convierte tablets y celulares Android en equipos que solo abren las apps permitidas, con panel de administración protegido por PIN. `Kotlin` `Android Device Owner`
 - **WhatsApp Business:** bot sobre la API de Meta y panel de atención en tiempo real con seguimiento de clientes. `Python` `TypeScript` `React`
 
 ### SIMA ISP · freelance · marzo – junio 2026
